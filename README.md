@@ -15,8 +15,8 @@ Four deep learning approaches applied to different PDE problems:
 
 ## Contents
 
-- `Problem_A.ipynb` — VPINN inverse problem
-- `Problem_B.ipynb` — Deep Ritz Method
-- `Problem_C.ipynb` — FNO
-- `problemd.ipynb` — PINO
-- `Deep_Learning_for_PDEs_Report.pdf` — full report
+- `Problem_A_Remy_Tribout.ipynb` — VPINN inverse problem
+- `Problem_B_Remy_Tribout.ipynb` — Deep Ritz Method
+- `Problem_C_Remy_Tribout.ipynb` — FNO
+- `Problem_D_Remy_Tribout.ipynb` — PINO
+- `Deep_Learning_PDEs_Report_Remy_Tribout.pdf` — full report
